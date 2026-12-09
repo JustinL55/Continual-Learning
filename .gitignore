@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+
+# Sensitive information
+.env
+.env.local
+
+# Temporary files
+*.tmp
+.ipynb_checkpoints/
